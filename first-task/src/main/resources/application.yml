@@ -1,0 +1,7 @@
+spring:
+  profiles:
+    active: init
+
+contacts:
+  init-file: default-contacts.txt
+  save-file: saved-contacts.txt
